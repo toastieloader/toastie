@@ -1,0 +1,74 @@
+<p align="center"><img src="assets/toastie-320.png" alt="Toastie" width="180"></p>
+
+# Toastie
+
+A mod loader for Toast Flipper.
+
+The easy way is the [setup program](https://github.com/toastieloader/installer/releases/latest/download/ToastieSetup.exe):
+it puts the loader in `%LOCALAPPDATA%\Toastie\loader`, adds a shortcut, and can
+install the CLI in a `cli` folder beside it.
+
+You can also use `Toastie.exe` from here on its own. Put it in a folder, put your
+mods next to it, and start the game from there. Either way your game files are
+never changed, so starting Toast Flipper from Steam is still the normal game.
+
+## How to use it
+
+1. Close Toast Flipper if it is open.
+2. Put `Toastie.exe` in a folder of its own, for example `C:\Games\Toastie`.
+3. Put the mods you want in the `mods` folder next to it.
+4. Run `Toastie.exe`.
+
+Right click **Shop** on the title screen and the label becomes **Mods**. Left
+click it to open the list. Right click again to put the shop back.
+
+## The Mods screen
+
+One row for each mod you have, with its icon, its name and a View button. There
+is a search box, and three buttons to show all mods, only the ones that are on,
+or only the ones that are off.
+
+**Add a file** takes a `.tfm` from anywhere on your PC. It is checked against
+the published mod list first: a file that is on the list is saved straight into
+the mods folder, and anything else says it is not officially tested and may be
+unsafe, with **Trust** and **Cancel**.
+
+Open a mod and you get its About page, its Changelog, and buttons to turn it off
+or remove it. Mods that have settings get a gear button, which opens a page of
+switches and sliders for that mod.
+
+**Restart** sits at the bottom beside Back to menu. It starts the game again, so
+a mod you have just installed from Browse is loaded without closing the game by
+hand.
+
+## Options
+
+```
+Toastie.exe                      start with the mods in the mods folder
+Toastie.exe --exe "D:\...\Toast Flipper.exe"
+Toastie.exe --mods "D:\my mods"
+Toastie.exe --dry-run            show what would load, without starting the game
+```
+
+Toastie finds the usual Steam copy of the game by itself. If yours is somewhere
+else, pass `--exe`, or save this as `toastie.config.json` next to `Toastie.exe`:
+
+```json
+{ "gameExe": "D:\\SteamLibrary\\steamapps\\common\\Toast Flipper\\Toast Flipper.exe" }
+```
+
+## Turning it off
+
+Delete the folder. Your mods are inside it, so they go too. There is nothing
+else on your PC to clean up.
+
+## Making mods
+
+Get the [Toastie CLI](https://github.com/toastieloader/cli/releases) and run
+`toastie create my-mod`. The [mod docs](https://toastieloader.github.io/docs/mod-api.html)
+explain the rest.
+
+## Licence
+
+The launcher is closed source, but free to use. You can share links to the
+official releases. See [LICENSE](LICENSE).

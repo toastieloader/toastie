@@ -1,0 +1,30 @@
+# Changelog
+
+## 1.3.0
+
+- **Add a file** on the Mods screen: pick a `.tfm` from anywhere on the PC and
+  Toastie checks it against the published mod list before saving it.
+- A file that is not on the list says it is not officially tested and may be
+  unsafe, with Trust and Cancel. Trust saves it, Cancel drops it.
+- The packed text is checked before it is written, and the file is saved under
+  the name the mod gives itself.
+
+## 1.2.0
+
+- A Restart button on the Mods screen, beside Back to menu: it starts the game
+  again and loads a mod you have just installed, without closing the game by
+  hand.
+- Browse and the Installed list now say Press Restart, since the button is on
+  the same screen.
+
+## 1.0.0
+
+- One exe: the launcher and the loader are compiled together, so there is no
+  `Toastie.bat` and no folder of scripts to keep in place.
+- Mods screen with search, All / On / Off chips, a page per mod, and a settings
+  page per mod built from the mod's own schema.
+- Mods can be disabled and uninstalled from the game; an uninstalled build stays
+  gone until it is rebuilt.
+- `@api` in a mod header: a launcher that is too old says so instead of
+  half-loading the mod.
+- `--dry-run` prints exactly what would load.

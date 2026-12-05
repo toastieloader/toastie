@@ -1,0 +1,12 @@
+# Closed source. The repo publishes the compiled launcher only.
+src/
+scripts/
+loader/
+package.json
+package-lock.json
+node_modules/
+build/
+toastie.config.json
+
+# The exe is a release asset: it is over GitHub's 100 MB per-file git limit.
+dist/
