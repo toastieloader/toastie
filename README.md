@@ -35,11 +35,27 @@ unsafe, with **Trust** and **Cancel**.
 
 Open a mod and you get its About page, its Changelog, and buttons to turn it off
 or remove it. Mods that have settings get a gear button, which opens a page of
-switches and sliders for that mod.
+switches and sliders for that mod. Mods with keys get a Keybinds tab where any
+key can be swapped for another.
+
+The **Loader** tab holds the loader's own settings: where the gameplay key
+hints appear (off, in game, in the pause menu or both), which corner, one or two
+columns, their size, whether only useful keys are listed, which side of the
+pause menu holds the mod buttons, their status badges and heading, wide popups,
+and a reset.
 
 **Restart** sits at the bottom beside Back to menu. It starts the game again, so
 a mod you have just installed from Browse is loaded without closing the game by
 hand.
+
+## In a level
+
+Every mod has one small button on the right of the pause menu. Click it to open
+that mod's popup with all of its controls; nothing is drawn over the level.
+
+The keys a mod can use are listed at the bottom left while you play. Hints only
+show the keys that do something right now: for example, F8 stays visible with
+practice off, while F9 and F10 join it once practice is on.
 
 ## Options
 

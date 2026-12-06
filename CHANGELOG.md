@@ -1,5 +1,17 @@
 # Changelog
 
+## 1.5.0
+
+- Every mod gets a small button in the pause menu. It opens one popup with that
+  mod's full controls, so no mod cards sit over the level and the left side of
+  the pause menu stays clear.
+- Rebindable keys for every mod, on the mod's Keybinds tab in the Mods screen.
+- A small key hint strip during play. It follows the mods' state, so practice
+  keys appear only while practice is on and frame-step keys only while frozen.
+- A **Loader** tab in the Mods screen: hint visibility (off, game, pause or
+  both), corner, one or two columns, size, only useful keys, pause-menu button
+  side, status badges, MODS heading, wide popups and a reset.
+
 ## 1.4.0
 
 - Mod pages render full Markdown: headings, bold, italic, bold italic,
