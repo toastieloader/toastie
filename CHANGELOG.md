@@ -1,5 +1,17 @@
 # Changelog
 
+## 1.5.2
+
+- Installed mods show their tags. A .tfm packed before tags existed has none
+  of its own, so the catalogue's tags are used for it instead.
+- A tag on a card is a label again. The count beside it, (+1) and so on, opens
+  that mod's tags as a plain list; picking one filters by it.
+- Tags sit next to the version on an installed mod's detail page.
+- A mod's description is one line on a card. The full text stays on the mod
+  page.
+- The Filters popup reads tags for installed mods and no longer says there are
+  none while the catalogue is still loading.
+
 ## 1.5.1
 
 - Tags on every mod: a card shows its first tag and how many more it has, in

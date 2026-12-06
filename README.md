@@ -24,17 +24,20 @@ click it to open the list. Right click again to put the shop back.
 
 ## The Mods screen
 
-One row for each mod you have, with its icon, its name, its tags and a View
-button. There is a search box and a **Filters** button. The popup behind it
-shows a mod's tags and the On and Off states: choosing one state clears the
-other, and choosing the one already on shows everything again.
+One row for each mod you have, with its icon, its name, its first tag and a
+count for the rest. The count opens every tag on that mod as a plain list, and
+picking one shows only mods with that tag. There is a search box and a
+**Filters** button. The popup behind it toggles tags and the On and Off states:
+choosing one state clears the other, and choosing the one already on shows
+everything again.
 
 **Add a file** takes a `.tfm` from anywhere on your PC. It is checked against
 the published mod list first: a file that is on the list is saved straight into
 the mods folder, and anything else says it is not officially tested and may be
 unsafe, with **Trust** and **Cancel**.
 
-Open a mod and you get its About page, its Changelog, and buttons to turn it off
+Open a mod and its tags sit next to the version, above its About page, its
+Changelog, and buttons to turn it off
 or remove it. Mods that have settings get a gear button, which opens a page of
 switches and sliders for that mod. Mods with keys get a Keybinds tab where any
 key can be swapped for another.
