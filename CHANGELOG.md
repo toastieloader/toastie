@@ -1,5 +1,14 @@
 # Changelog
 
+## 1.5.1
+
+- Tags on every mod: a card shows its first tag and how many more it has, in
+  Browse and on the Installed list.
+- Click a tag on a card to show only mods with that tag.
+- One **Filters** button on Installed and Browse. Its popup toggles tags and
+  the On and Off states, where choosing one clears the other and choosing the
+  active one shows everything again.
+
 ## 1.5.0
 
 - Every mod gets a small button in the pause menu. It opens one popup with that

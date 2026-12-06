@@ -24,9 +24,10 @@ click it to open the list. Right click again to put the shop back.
 
 ## The Mods screen
 
-One row for each mod you have, with its icon, its name and a View button. There
-is a search box, and three buttons to show all mods, only the ones that are on,
-or only the ones that are off.
+One row for each mod you have, with its icon, its name, its tags and a View
+button. There is a search box and a **Filters** button. The popup behind it
+shows a mod's tags and the On and Off states: choosing one state clears the
+other, and choosing the one already on shows everything again.
 
 **Add a file** takes a `.tfm` from anywhere on your PC. It is checked against
 the published mod list first: a file that is on the list is saved straight into
