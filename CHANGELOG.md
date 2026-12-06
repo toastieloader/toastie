@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.4.0
+
+- Mod pages render full Markdown: headings, bold, italic, bold italic,
+  underline, strikethrough, inline and fenced code, links, blockquotes, nested
+  and ordered lists, task lists and tables with aligned columns.
+- Markdown is built with DOM nodes rather than injected HTML, so a mod's
+  ABOUT.md cannot add markup to the loader.
+
 ## 1.3.0
 
 - **Add a file** on the Mods screen: pick a `.tfm` from anywhere on the PC and
