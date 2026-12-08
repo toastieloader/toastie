@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.6.0
+
+- Mod files are encrypted. A `.tfm` can no longer be opened as text, and a file
+  that was changed after it was built is refused instead of loading. The name
+  is still `.tfm`, and older unencrypted `.tfm` files keep working.
+
 ## 1.5.2
 
 - Installed mods show their tags. A .tfm packed before tags existed has none
