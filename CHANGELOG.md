@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.7.0
+
+- Mod files are packed in a new container. A `.tfm` is a binary file now: no
+  part of it can be read as text, and each part of a mod is sealed on its own.
+  A file changed after it was built is still refused.
+- Files packed by an earlier Toastie no longer load. Download the mod again
+  from the mods list, or press Get on the Mods screen.
+
 ## 1.6.0
 
 - Mod files are encrypted. A `.tfm` can no longer be opened as text, and a file
