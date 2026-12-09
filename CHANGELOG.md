@@ -1,5 +1,15 @@
 # Changelog
 
+## 1.8.0
+
+- The Mods screen follows the language chosen in the game. All nine game
+  languages are included, and the title bar shows which one is selected.
+- Mods can carry `lang/<code>.json` for the same nine languages. Their title,
+  description and UI text follow the game's choice, and an older loader is
+  refused instead of loading a mod without its text.
+- The Browse and Installed tags, the Filters panel and the tag list are
+  translated too.
+
 ## 1.7.0
 
 - Mod files are packed in a new container. A `.tfm` is a binary file now: no

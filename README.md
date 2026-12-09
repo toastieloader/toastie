@@ -42,6 +42,12 @@ or remove it. Mods that have settings get a gear button, which opens a page of
 switches and sliders for that mod. Mods with keys get a Keybinds tab where any
 key can be swapped for another.
 
+The screen follows the language chosen in the game (Settings > Language). It
+ships with all nine game languages — English, French, Italian, German, Spanish,
+Simplified Chinese, Japanese, Korean and Brazilian Portuguese — and the title
+bar shows the current one. Mods carry their own translations, so a mod's title,
+description and controls use the same language.
+
 The **Loader** tab holds the loader's own settings: where the gameplay key
 hints appear (off, in game, in the pause menu or both), which corner, one or two
 columns, their size, whether only useful keys are listed, which side of the
