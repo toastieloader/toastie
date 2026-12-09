@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.8.2
+
+- The Mods label on the main menu, the Mods screen and mod panels now follow
+  a language change at once, without a restart.
+
 ## 1.8.1
 
 - Browse shows each mod's name and description in the language chosen in the
