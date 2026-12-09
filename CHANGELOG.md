@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.8.3
+
+- Korean loads when the game stores the language as "kr".
+- The Shop entry is found again when the game rebuilds the main menu after a
+  language change, so the Mods label follows the new language.
+
 ## 1.8.2
 
 - The Mods label on the main menu, the Mods screen and mod panels now follow
