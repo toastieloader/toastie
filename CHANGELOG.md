@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.8.1
+
+- Browse shows each mod's name and description in the language chosen in the
+  game, instead of the English catalogue text.
+
 ## 1.8.0
 
 - The Mods screen follows the language chosen in the game. All nine game
